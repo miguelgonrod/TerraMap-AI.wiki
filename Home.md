@@ -10,7 +10,7 @@ Terramap-AI is available under the BSD-3-Clause license. See the LICENSE file fo
 
 ## Installation
 
-Still in development...
+For further details on the installation, check the [README.md](https://github.com/miguelgonrod/TerraMap-AI/blob/main/README.md) file in the package.
 
 ## Tools
 
